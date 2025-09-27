@@ -1,0 +1,6 @@
+*.pkl
+*.csv
+*.zip
+archive/*.pkl
+archive/*.csv
+archive/*.zip
